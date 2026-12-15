@@ -1,0 +1,34 @@
+# 321565
+
+我喜欢把「哪里不对」追到具体的一行、一张表、一个文件。下面三个小工具都能在本地用。
+
+I like tools that point to the exact row, file or line of HTML worth checking. Here are three I’ve been working on.
+
+### [Refund Lens](https://github.com/321565/refund-lens) · 退款对账
+
+一笔订单收了 120，分两次退了 70 和 60.50。多退的 10.50 是怎么来的？点开示例里的 `SO-1041`，就能看到原表的两行记录。
+
+When one order has several refunds, it’s easy to miss an overpayment. Pick an order to see the numbers side by side, then export the ones you want to check.
+
+[试试示例数据 · Try the sample](https://321565.github.io/refund-lens/)　·　JavaScript
+
+### [Site Trace](https://github.com/321565/site-trace) · 网站发布前检查
+
+文件名是 `Cover.svg`，网页里却写成了 `cover.svg`。自己电脑上看着没问题，上线才发现图丢了。这个工具会告诉你该改哪一行。
+
+Check a static site before publishing. The report shows missing files, links that jump to the wrong folder, and headings that no longer match their links.
+
+[打开交互报告 · Explore the report](https://321565.github.io/site-trace/)　·　Python
+
+### [Workshop Check](https://github.com/321565/workshop-check) · Steam 创意工坊更新对比
+
+昨晚还能玩的模组，今天更新后多了哪些文件？保留一份检查记录，下次更新就能对比。遇到需要留意的文件，还能查到它属于哪个模组。
+
+Compare two snapshots of your Workshop folder. See which mod added or changed a file and what caught the checker’s attention. It won’t remove anything or guarantee a mod is safe.
+
+[查看演示 · View a sample report](https://github.com/321565/workshop-check/blob/main/preview.jpg)　·　Python
+
+---
+
+这些是个人项目，开发时用到了 AI。示例数据都是虚构的。  
+Personal projects built with AI assistance. All sample data is fictional.
