@@ -26,7 +26,7 @@ Check a static site before publishing. The report shows missing files, links tha
 
 Compare two snapshots of your Workshop folder. See which mod added or changed a file and what caught the checker’s attention. It won’t remove anything or guarantee a mod is safe.
 
-[查看演示 · View a sample report](https://github.com/321565/workshop-check/blob/main/preview.jpg)　·　Python
+[打开演示报告](https://321565.github.io/workshop-check/) · [Explore the report in English](https://321565.github.io/workshop-check/#en)　·　Python
 
 ---
 
