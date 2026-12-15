@@ -1,8 +1,8 @@
 # 321565
 
-我喜欢把「哪里不对」追到具体的一行、一张表、一个文件。下面三个小工具都能在本地用。
+我喜欢把「哪里不对」追到具体的一行、一张表、一个文件。下面这些小工具都能在本地用。
 
-I like tools that point to the exact row, file or line of HTML worth checking. Here are three I’ve been working on.
+I like tools that point to the exact row, file or line of HTML worth checking. You can run all of these locally.
 
 ### [Refund Lens](https://github.com/321565/refund-lens) · 退款对账
 
@@ -27,6 +27,22 @@ Check a static site before publishing. The report shows missing files, links tha
 Compare two snapshots of your Workshop folder. See which mod added or changed a file and what caught the checker’s attention. It won’t remove anything or guarantee a mod is safe.
 
 [打开演示报告](https://321565.github.io/workshop-check/) · [Explore the report in English](https://321565.github.io/workshop-check/#en)　·　Python
+
+### [Entry Review](https://github.com/321565/entry-review) · 报名表复核
+
+两个人共用一个邮箱报名，按邮箱去重就会少算一个人。这个工具按报名编号核对，遇到同一笔报名写着两种付款状态，会把两行都留给你查。
+
+Two runners can share one email. Compare registration exports by form and entry ID, then trace any conflicting payment labels back to the original rows.
+
+[查看示例和运行说明 · Try the CSV example](https://github.com/321565/entry-review#readme)　·　Python
+
+### [Hook Replay](https://github.com/321565/hook-replay) · 订单通知回放
+
+快递已经发出，系统才收到“已打包”的通知。在示例里连跑两次，你能看到为什么订单没有退回旧状态，哪些通知需要人工核对。
+
+An order has shipped, but a delayed update says it’s still being packed. Replay the same eight events twice and see why the second run changes nothing.
+
+[逐条看处理结果 · Follow the eight events](https://github.com/321565/hook-replay#readme)　·　Python · SQLite
 
 ---
 
